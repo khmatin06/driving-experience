@@ -1,0 +1,5 @@
+The Supervised Driving Log is a web app that helps learner drivers track and manage their supervised driving practice before getting a driver’s license. Built with PHP and MySQL, it uses an object-oriented structure and provides secure user login and personalized data management. Users can record detailed driving sessions, including date, time, distance, duration, and conditions like weather, traffic, road type, and surface quality.
+
+The dashboard shows quick stats such as total sessions, kilometers driven, and average distance per trip. A fixed left sidebar makes it easy to navigate Home, Add Experience, Summary, and Statistics. The Summary page features an interactive table with search, sort, and filter options, plus a chart of cumulative progress. The Statistics section uses charts to break down experiences by weather, traffic, road type, and surface.
+
+The app is responsive, working smoothly on desktop and mobile. User data is protected with password hashing, prepared statements, and session-based authentication to keep each user’s records private.
